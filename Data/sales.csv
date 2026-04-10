@@ -1,0 +1,5 @@
+order_id,customer_id,amount,city,date
+1,101,500,Mumbai,2024-01-01
+2,102,300,Pune,2024-01-01
+3,103,700,Mumbai,2024-01-02
+4,104,200,Delhi,2024-01-02
